@@ -1,0 +1,27 @@
+*{box-sizing: border-box;
+padding: 0;
+margin: 0;
+}
+
+
+a{text-decoration: none;
+color: black;}
+.fs-small{font-size: 12px;}
+.gray-color{background-color: #F4F5F8;
+}
+.text{font-weight: bold;}
+.text1{font-weight: 500;}
+.ax{ width: 100% !important;
+display: block;
+overflow-x: hidden;}
+.mt{margin-top: -150px;
+margin-left: 50px;}
+.mt1{border-top: -250px;
+margin-left: 50px;}
+.ax{width: 280px !important;
+    height: 300px !important;
+background-color:  #F4F5F8;
+padding: 30px !important;}
+.card-img{
+    width: 230px;
+}
